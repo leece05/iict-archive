@@ -1,0 +1,126 @@
+{
+  "source": "Online College Social Life Survey (OCSLS), 2005-2011",
+  "question": "How many times did you and your significant other go out on a date before you became an exclusive couple?",
+  "n": 5343,
+  "places": [
+    {
+      "name": "Class",
+      "counts": [
+        53,
+        63,
+        83,
+        96,
+        75,
+        71,
+        22,
+        8,
+        7,
+        7,
+        117
+      ],
+      "total": 602
+    },
+    {
+      "name": "Student club/team",
+      "counts": [
+        33,
+        25,
+        48,
+        50,
+        26,
+        21,
+        8,
+        7,
+        9,
+        2,
+        37
+      ],
+      "total": 266
+    },
+    {
+      "name": "Dorm",
+      "counts": [
+        158,
+        125,
+        182,
+        160,
+        81,
+        97,
+        26,
+        29,
+        19,
+        5,
+        151
+      ],
+      "total": 1033
+    },
+    {
+      "name": "Work",
+      "counts": [
+        28,
+        30,
+        84,
+        81,
+        63,
+        65,
+        23,
+        18,
+        11,
+        8,
+        116
+      ],
+      "total": 527
+    },
+    {
+      "name": "Personal ad/dating service",
+      "counts": [
+        4,
+        9,
+        12,
+        8,
+        10,
+        4,
+        4,
+        2,
+        4,
+        1,
+        15
+      ],
+      "total": 73
+    },
+    {
+      "name": "At a party/bar/nightclub",
+      "counts": [
+        70,
+        91,
+        171,
+        203,
+        149,
+        150,
+        75,
+        27,
+        29,
+        26,
+        236
+      ],
+      "total": 1227
+    },
+    {
+      "name": "Other",
+      "counts": [
+        177,
+        168,
+        218,
+        232,
+        202,
+        158,
+        78,
+        50,
+        34,
+        15,
+        283
+      ],
+      "total": 1615
+    }
+  ]
+}
